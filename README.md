@@ -2,7 +2,7 @@
 
 一个用 **纯 HTML + Canvas + 原生 JavaScript** 编写的经典坦克大战（Battle City 风格）网页游戏。整个游戏只有一个 `index.html` 文件，零依赖、零构建、离线可玩，同时支持键盘和手机触屏操作。
 
-> **在线试玩：** https://YOUR_USERNAME.github.io/tank-battle/
+> **在线试玩：** https://yeye-cloud.github.io/tank-battle/
 
 ---
 
